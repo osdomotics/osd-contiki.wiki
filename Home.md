@@ -5,7 +5,7 @@ Getting Help
 
 Website
 -------
-Check the [Contiki website](http://wiki.osdomotics.com/)
+Check the [OSD-Contiki website](http://wiki.osdomotics.com/)
 
 Stackoverflow
 -------------
