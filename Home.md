@@ -56,7 +56,7 @@ Install **both** AVR Studio, an IDE for developing applications for AVR devices,
 * download and install [**AVR Studio**](http://www.atmel.com/microsite/atmel_studio6/)
 * download and install [**WinAVR**](http://winavr.sourceforge.net/)
 
-## Build Contiki's slip-radio application for the Nooliberry
+## Build Contiki's slip-radio application for the Merkurboard
 
 <pre>  cd $CONTIKI_HOME/examples/ipv6/slip-radio
   make TARGET=osd-merkur
