@@ -12,9 +12,4 @@ Online presence:
 
 ## Tutorials
 
-
-Website
--------
-Check the [OSD-Contiki website](http://wiki.osdomotics.com/)
-
 # Organization, etc.
