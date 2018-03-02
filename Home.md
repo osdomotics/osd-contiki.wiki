@@ -2,6 +2,7 @@ OSD-Contiki is an operating system for resource-constrained devices in the Inter
 
 Online presence:
 * GitHub repository: [https://github.com/osdomotics/osd-contiki](https://github.com/osdomotics/osd-contiki)
+* Web site: [OSD-Contiki](http://wiki.osdomotics.com)
 
 # **Documentation**
 ## Setting up OSD-Contiki
