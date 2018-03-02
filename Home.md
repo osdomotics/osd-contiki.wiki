@@ -6,13 +6,11 @@ OSD-Contiki is an operating system for resource-constrained devices in the Inter
 
 ## Programming OSD-Contiki
 
-# Tutorials
+## Tutorials
 
-Getting Help
-============
 
 Website
 -------
 Check the [OSD-Contiki website](http://wiki.osdomotics.com/)
 
-
+# Organization, etc.
