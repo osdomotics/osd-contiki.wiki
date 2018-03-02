@@ -9,8 +9,8 @@ Online presence:
 * [Native toolchain installation (Linux)](https://github.com/osdomotics/osd-contiki/wiki/Toolchain-installation-on-Linux)
 
 ## Programming OSD-Contiki
-* Contributing
 * Repository structure
 ## Tutorials
 * Hello, World!
 # Organization, etc.
+* Contributing
