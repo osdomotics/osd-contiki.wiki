@@ -2,7 +2,7 @@ OSD-Contiki is an operating system for resource-constrained devices in the Inter
 
 # **Documentation**
 ## Setting up OSD-Contiki
-* Native toolchain installation (Linux)
+* [Native toolchain installation (Linux)](https://github.com/osdomotics/osd-contiki/wiki/Toolchain-installation-on-Linux)
 
 Getting Help
 ============
