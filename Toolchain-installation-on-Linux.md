@@ -26,3 +26,5 @@ To be able to access the USB without using sudo, the user should be part of the 
 $ sudo usermod -a -G plugdev <user>
 $ sudo usermod -a -G dialout <user>
 ```
+### After configuration
+Logout the system after all configurations have been made and Login again.
